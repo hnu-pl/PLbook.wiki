@@ -17,6 +17,7 @@ Welcome to the PLbook wiki!
 - p.190: `[49]` ==> `[16]`
 - p.205: 아래 그림처럼 자기 자신을 참조하는 화살표가 출력되어야 하는데 제대로 렌더링되지 않았음
   ![p.205 missing self arrow](https://raw.githubusercontent.com/hnu-pl/PLbook/main/imgs/p205arrow.png)
+- p.206: 파란색으로 ==> 물결무늬 밑줄로
 - p.211: 마지막 줄에 "자연수 및 그에 연산을 ..." ==> "자연수 및 그에 대한 연산을 ..."
 - p.212: $\mathcal{M};\rho\vdash P~$ ==> $~\mathcal{M};\rho\models P$
 - p.220: 안전성를 ==> 안전성을
