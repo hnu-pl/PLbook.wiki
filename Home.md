@@ -22,4 +22,5 @@ Welcome to the PLbook wiki!
 - p.212: $\mathcal{M};\rho\vdash P~$ ==> $~\mathcal{M};\rho\models P$
 - p.220: 안전성를 ==> 안전성을
 - p.223: 이론를 ==> 이론을
+- p.238: `tyrecon` ==> `recon`, `tyinf` ==> `infer`
 - p.243: 끝부분 14.5절에서 "... 타입(Ty)에 대한 일치화를 ~~통해~~ 설명하자면 ..."
