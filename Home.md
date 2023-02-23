@@ -10,6 +10,7 @@ Welcome to the PLbook wiki!
 - p.101: **리스트 조건제시법** 바로 밑에 ~~set comprehension~~ 이 부분은 색인 명령어를 실수해 본문으로 잘못 출력되어비린 상황. 그냥 "수학에서 집합 ..." 부터 문장이 시작한다고 보면 됨 
 - p.126: `[12]`번 셀 마지막 줄 `step it` 다음에 오는 주석 중에서 `(\w.\v x)` 부분을 `(\w.\v.v x)`로 수정해야
 - p.133: ~~Church encoding|see처치 인코딩,~~ 이 부분도 색인 명령어를 실수해 본문으로 잘못 출력되어비린 상황.
+- p.134: 다형타입로 ==> 다형타입으로
 - p.205: 아래 그림처럼 자기 자신을 참조하는 화살표가 출력되어야 하는데 제대로 렌더링되지 않았음
   ![p.205 missing self arrow](https://raw.githubusercontent.com/hnu-pl/PLbook/main/imgs/p205arrow.png)
 - p.211: 마지막 줄에 "자연수 및 그에 연산을 ..." ==> "자연수 및 그에 대한 연산을 ..."
