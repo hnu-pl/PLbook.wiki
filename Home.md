@@ -54,6 +54,7 @@ Welcome to the PLbook wiki!
 - p.155 적용 먼저(call-by-value) ==> 적용 먼저(call-by-name)
 - p.165: 9.3.4 제목에서 evaulation ==> evaluation
 - p.168: 이제 CESKz 하스켈로 ==> 이제 CESKz를 하스켈로
+- p.186: 파서의 타입을 여러 번에 결쳐 일반화할 수 있다. ==> 파서의 타입을 다음과 **같이** 여러 번에 **걸쳐** 일반화할 수 있다.
 - p.190: `[49]` ==> `[16]`
 - p.194: FAC언어를 토큰화를 ==> FAC언어의 토큰화를
 - p.201: embeeded ==> embeded
