@@ -65,6 +65,7 @@ Welcome to the PLbook wiki!
 - p.212: $\mathcal{M};\rho\vdash P~$ ==> $~\mathcal{M};\rho\models P$
 - p.220: 안전성를 ==> 안전성을
 - p.220: 제공하려는 한다. ==> 제공하려고 한다.
+- p.221: (연습문제 1번) `[5]`번 셀의 eval 함수에서 ==> `[6]`번 셀의 eval 함수에서
 - p.223: 이론를 ==> 이론을
 - p.238: `tyrecon` ==> `recon`, `tyinf` ==> `infer`
 - p.238: 서로 겹치지 i를 ==> 서로 겹치지 않도록 i를
