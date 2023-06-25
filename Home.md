@@ -53,7 +53,7 @@ Welcome to the PLbook wiki!
 - p.153: 식($e$)와 ==> 식($e$)과
 - p.155 적용 먼저(call-by-value) ==> 적용 먼저(call-by-name)
 - p.160: 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1$)일 ==> 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1\rangle$)일
-- p.160: 나중의 할 일 ==> 나중에 할 일 (두 군데 있음)
+- p.160: 나중의 할 일 ==> 나중에 할 일 (세 군데 있음. 둘째, 셋쩨, 넷쩨 항목에서 하나씩)
 - p.165: 9.3.4 제목에서 evaulation ==> evaluation
 - p.168: 이제 CESKz 하스켈로 ==> 이제 CESKz를 하스켈로
 - p.168: 이를 포함하는 ~~포함하는~~ 클로저 ('포함하는'이 두 번 반복됨)
