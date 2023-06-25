@@ -52,6 +52,7 @@ Welcome to the PLbook wiki!
 - p.139:  `(\x -> 1+y)` ==> `(\x -> 1+x)`
 - p.153: 식($e$)와 ==> 식($e$)과
 - p.155 적용 먼저(call-by-value) ==> 적용 먼저(call-by-name)
+- p.160: 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1$)일 ==> 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1\rangle$)일
 - p.165: 9.3.4 제목에서 evaulation ==> evaluation
 - p.168: 이제 CESKz 하스켈로 ==> 이제 CESKz를 하스켈로
 - p.168: 이를 포함하는 ~~포함하는~~ 클로저 ('포함하는'이 두 번 반복됨)
