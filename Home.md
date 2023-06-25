@@ -65,6 +65,7 @@ Welcome to the PLbook wiki!
 - p.188: 천제 ==> 전체
 - p.190: `[49]` ==> `[16]`
 - p.194: FAC언어를 토큰화를 ==> FAC언어의 토큰화를
+- p.194: 결과(n)을 ==> 결과(n)를
 - p.201: embeeded ==> embeded
 - p.205: 아래 그림처럼 자기 자신을 참조하는 화살표가 출력되어야 하는데 제대로 렌더링되지 않았음
   ![p.205 missing self arrow](https://raw.githubusercontent.com/hnu-pl/PLbook/main/imgs/p205arrow.png)
