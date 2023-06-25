@@ -4,7 +4,7 @@ Welcome to the PLbook wiki!
 [프로그래밍언어론 Programming Language Theory (with exercises in Haskell)](https://search.shopping.naver.com/book/catalog/37829505620), 도서출판 홍릉, 2013-01-31 초판1쇄 발행, ISBN13 9791156000884
 
 ## 초판1쇄 2023년 1학기 한남대 컴공 프로그래밍언어론 수강생 오탈자 보고자
-김민식, 김종윤, 박준형, 신수민, 윤승준, 이재혁, 임도은, 정종운
+김민식, 김종윤, 박준형, 서지웅, 신수민, 윤승준, 이동복, 이재혁, 임도은, 정종운
 
 ## 초판1쇄
 - p.v, p.78, p.79, p.230 : 지역번수 ==> 지역**변**수 (절 제목 및 코드 셀 안의 주석 부분에)
