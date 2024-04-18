@@ -94,6 +94,7 @@ Welcome to the PLbook wiki!
 - p.212 에컨대 ==> 예컨대
 - p.212: $\mathcal{M};\rho\vdash P~$ ==> $~\mathcal{M};\rho\models P$
 - p.213: 의미구조과 ==> 의미구조와
+- p.216: 같아야 한다는 전제조건 있으며 -> 같아야 한다는 전제조건**이** 있으며
 - p.219: 정의의 ==> 정의
 - p.220: 안전성(completeness)는 ==> 안전성(completeness)은
 - p.220: 작성하려 시도 ==> 작성하려 시도해도
