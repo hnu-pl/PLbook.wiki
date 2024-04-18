@@ -10,6 +10,7 @@ Welcome to the PLbook wiki!
 김지민,
 문해찬,
 명현철,
+성재빈,
 성준모,
 유진호,
 이규호,
