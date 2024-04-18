@@ -69,6 +69,7 @@ Welcome to the PLbook wiki!
 - p.134: 다형타입로 ==> 다형타입으로
 - p.138: 0과 1해당하는 => 0과 1에 해당하는
 - p.139:  `(\x -> 1+y)` ==> `(\x -> 1+x)`
+- p.141: 괄호와 쉼표 사에에 ==> 괄호와 쉼표 사이에
 - p.153: 식($e$)와 ==> 식($e$)과
 - p.155 적용 먼저(call-by-value) ==> 적용 먼저(call-by-name)
 - p.160: 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1$)일 ==> 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1\rangle$)일
