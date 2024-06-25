@@ -119,6 +119,7 @@ Welcome to the PLbook wiki!
 - p.212: $\mathcal{M};\rho\vdash P~$ ==> $~\mathcal{M};\rho\models P$
 - p.213: 의미구조과 ==> 의미구조와
 - p.216: 같아야 한다는 전제조건 있으며 -> 같아야 한다는 전제조건**이** 있으며
+- p.216: 다형성(polymorphsm) -> 다형성(polymorphism)
 - p.219: 정의의 ==> 정의
 - p.220: 안전성(completeness)는 ==> 안전성(completeness)은
 - p.220: 작성하려 시도 ==> 작성하려 시도해도
@@ -127,9 +128,11 @@ Welcome to the PLbook wiki!
 - p.221: 간소회 ==> 간소화
 - p.221: (연습문제 1번) `[5]`번 셀의 eval 함수에서 ==> `[6]`번 셀의 eval 함수에서
 - p.223: 이론를 ==> 이론을
+- p.224: 유효범휘 ==> 유효범위
 - p.228: 연달아 겹쳐진 람다요약식이 와 같이 ==> 연달아 겹쳐진 람다요약식이 $(\lambda x_1.\lambda x_{22}.\ldots\lambda x_{2k}.e)~e_{21}~e_{22}\\,\\cdots\\,e_{2k}$와 같이
 - p.238: `tyrecon` ==> `recon`, `tyinf` ==> `infer`
 - p.238: 서로 겹치지 i를 ==> 서로 겹치지 않도록 i를
+- p.230: `[19]`번 셀 주석에서 undefiend ==> undefined
 - p.243: 끝부분 14.5절에서 "... 타입(Ty)에 대한 일치화를 ~~통해~~ 설명하자면 ..."
 - p.250: (연습문제 3번)
   ... 방식 U(그림 14.1)을 따라 만들어지는 타입 치환의 멱등성(idempotence)이 어떻게 보장되는지 ... ==>
