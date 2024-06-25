@@ -110,9 +110,12 @@ Welcome to the PLbook wiki!
 - p.190: `[49]` ==> `[16]`
 - p.194: FAC언어를 토큰화를 ==> FAC언어의 토큰화를
 - p.194: 결과(n)을 ==> 결과(n)를
+- p.196: 컴비네터까지 ==> 컴비네이터까지
 - p.200: `lexFAC :: Parser Char Tok` ==> `lexFAC :: Parser Char [Tok]`
 - p.203: 프로그래밍어 ==> 프로그래밍언어
-- p.201: embeeded ==> embeded
+- p.201: embeeded ==> embeded, embeded ==> embedded
+- p.201: 우선순와의 ==> 우선순위와
+- p.201: 강하게 결하는 ==> 강하게 결합하는
 - p.205: 아래 그림처럼 자기 자신을 참조하는 화살표가 출력되어야 하는데 제대로 렌더링되지 않았음
   ![p.205 missing self arrow](https://raw.githubusercontent.com/hnu-pl/PLbook/main/imgs/p205arrow.png)
 - p.206: "파란색으로" 에서 '파란색' 부분에다 p.204에서처럼 물결무늬 밑줄 추가할 것. 단도로 인쇄하는 바람에 색이 표시가 안되어서 물결무늬 밑줄도 함께 표기하게 된 것인데 처음에 한군데만 처리해 놓고 또 한번 더 나오는 곳에는 안해놓았음
