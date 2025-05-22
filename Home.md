@@ -90,9 +90,9 @@ Welcome to the PLbook wiki!
 - p.133-134: 처치-인코딩 ==> 처치 인코딩 (그림 8.3 캡션과 p.134 중간쯤에. 뵘-베라르두치 여기 두 사람 이름 사이에 선을 긋다가 처치 다음에까지 선을 실수로 ...) 
 - p.134: 다형타입로 ==> 다형타입으로
 - p.134: `ifte`및 단순타입 버전 예시에 타입에 파라매터 한 개가 빠져 있음
-  - $\textsf{BOOL}\to T\to T$ ==> $\textsf{BOOL}\to T\to T \to T$
-  - $\textsf{BOOL_{Int}}\to \textsf{Int}\to \textsf{Int}$ ==> $\textsf{BOOL}\to \textsf{Int}\to \textsf{Int} \to \textsf{Int}$
-  - $\textsf{BOOL_{String}}\to \textsf{String}\to \textsf{String}$ ==> $\textsf{BOOL}\to \textsf{String}\to \textsf{String} \to \textsf{String}$
+  - $\textsf{BOOL}\to T\to T\quad$ ==> $\quad\textsf{BOOL}\to T\to T \to T$
+  - $\textsf{BOOL}_\textsf{Int}\to \textsf{Int}\to \textsf{Int}\quad$ ==> $\quad\textsf{BOOL}\to \textsf{Int}\to \textsf{Int} \to \textsf{Int}$
+  - $\textsf{BOOL}_{String}\to \textsf{String}\to \textsf{String}\quad$ ==> $\quad\textsf{BOOL}\to \textsf{String}\to \textsf{String} \to \textsf{String}$
   - ...
 - p.138: 0과 1해당하는 => 0과 1에 해당하는
 - p.139:  `(\x -> 1+y)` ==> `(\x -> 1+x)`
