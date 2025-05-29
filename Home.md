@@ -91,13 +91,20 @@ Welcome to the PLbook wiki!
 - p.134: 다형타입로 ==> 다형타입으로
 - p.134: `ifte`및 단순타입 버전 예시에 타입에 파라매터 한 개가 빠져 있음
   - $\textsf{BOOL}\to T\to T\quad$ ==> $\quad\textsf{BOOL}\to T\to T \to T$
-  - $\textsf{BOOL}_\textsf{Int}\to \textsf{Int}\to \textsf{Int}\quad$ ==> $\quad\textsf{BOOL}_\textsf{Int}\to \textsf{Int}\to \textsf{Int} \to \textsf{Int}$
-  - $\textsf{BOOL}_\textsf{String}\to \textsf{String}\to \textsf{String}\quad$ ==> $\quad\textsf{BOOL}_\textsf{String}\to \textsf{String}\to \textsf{String} \to \textsf{String}$
+  - $\textsf{BOOL}_{\textsf{Int}}\to \textsf{Int}\to \textsf{Int}\quad$
+    ==>
+
+    $\quad\textsf{BOOL}_{\textsf{Int}}\to \textsf{Int}\to \textsf{Int} \to \textsf{Int}$
+  - $\textsf{BOOL}_{\textsf{String}}\to \textsf{String}\to \textsf{String}\quad$
+    ==> 
+    
+    $\quad\textsf{BOOL}_{\textsf{String}}\to \textsf{String}\to \textsf{String} \to \textsf{String}$
   - ...
 - p.138: 0과 1해당하는 => 0과 1에 해당하는
 - p.139:  `(\x -> 1+y)` ==> `(\x -> 1+x)`
 - p.141: 괄호와 쉼표 사에에 ==> 괄호와 쉼표 사이에
 - p.147: <그림 8.5>에서 맨 아래 가운데 카인드 규칙에서 소문자 $\lambda$ ==> 대문자 $\Lambda$
+- p.153: 9.2절 줄인(reduction) ==> 줄임(reduction)
 - p.153: 식($e$)와 ==> 식($e$)과
 - p.155 적용 먼저(call-by-value) ==> 적용 먼저(call-by-name)
 - p.160: 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1$)일 ==> 계산이 끝난 값의 형태($\langle\lambda x.e,\rho_1\rangle$)일
